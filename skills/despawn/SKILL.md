@@ -1,6 +1,6 @@
 ---
 name: despawn
-description: Delete the current user's merged branches, local and remote
+description: Delete merged branches, local and remote
 disable-model-invocation: true
 model: sonnet
 effort: medium
@@ -58,3 +58,11 @@ Run the steps below yourself, in the main chat. Do not delegate to a subagent.
   - PR Link
 
   - PR Owner
+
+- Leave the default branch out of the table.
+
+- If a repo has no branches to review, leave it out of the table.
+
+- If no repo has branches to review, say so instead of showing a table.
+
+- Order the table by Remote branch status: remains first, deleted second, none third. Within each status, order by Repo name.
