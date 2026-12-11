@@ -28,6 +28,7 @@ Run the steps below yourself, in the main chat. Do not delegate to a subagent.
 - Before syncing, note the commit the local default branch is on.
 
 - If the repo has uncommitted code, save it to a "save-point" branch, and stage, commit, sync to remote.
+  - Name the branch `save-point`. If that name already exists, locally or on remote, use `save-point1`, then `save-point2`, and so on.
 
 - Switch each repo to the default branch.
 
@@ -37,12 +38,10 @@ Run the steps below yourself, in the main chat. Do not delegate to a subagent.
 
   - Repo name
 
-  - Changes - PR link. "Changes" means the difference between the local default branch before the sync and after the sync.
-
-  - Changes - Who
+  - Changes - the number of PRs between the local default branch before the sync and after the sync.
 
   - Save-point branches
 
-- Give each change its own row. Never put more than one change in a row.
+- Give each repo one row.
 
-- If a repo has no changes, still show one row for it, with "no changes" in the changes columns.
+- If a repo has no changes, still show one row for it, with 0 in the Changes column.
